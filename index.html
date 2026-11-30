@@ -727,6 +727,12 @@
       font-size: 15px;
     }
 
+    .academy-event-image { min-height: 150px; background: var(--event-gradient); }
+    .academy-event-image::after { background: radial-gradient(circle at 85% 15%, rgba(255,255,255,.28), transparent 60%); }
+    .academy-event-symbol { position: absolute; inset: 12px 18px auto auto; font-size: 65px; line-height: 1; z-index: 1; }
+    .academy-event-description { white-space: pre-line; overflow-wrap: anywhere; }
+    .academy-event-location { margin: 14px 0 0; font-size: 13px; font-weight: 700; color: var(--muted); }
+
     .academy-event-link {
       margin-top: auto;
       padding-top: 18px;
@@ -1696,11 +1702,7 @@
     }
 
     function academyEventDescription(event) {
-      const raw = event.description || event.details || event.summaryText || '';
-      const div = document.createElement('div');
-      div.innerHTML = String(raw);
-      const text = (div.textContent || div.innerText || '').trim();
-      return text.length > 155 ? text.slice(0, 152).trim() + '…' : text;
+      return String(event.description || '').trim();
     }
 
     function academyFormatEventDate(event) {
@@ -1746,12 +1748,24 @@
       const image = document.createElement('div');
       image.className = 'academy-event-image';
 
-      const imageUrl = academyEventImage(event);
-      if (imageUrl) {
-        image.style.backgroundImage =
-          'linear-gradient(135deg, rgba(22,51,58,0.20), rgba(22,51,58,0.08)), url("' +
-          String(imageUrl).replace(/"/g, '%22') + '")';
-      }
+      const themes = [
+        [/chapel/i, 'linear-gradient(135deg,#c7b5e9,#e9dff8)', '✝'],
+        [/closed/i, 'linear-gradient(135deg,#efb7b7,#fbe5d5)', '❄'],
+        [/spirit/i, 'linear-gradient(135deg,#f6ce70,#fff0bd)', '★'],
+        [/easter/i, 'linear-gradient(135deg,#a9dfc6,#e5f6d4)', '✿'],
+        [/veteran/i, 'linear-gradient(135deg,#a9c7ed,#e1eaf9)', '★'],
+        [/trick|halloween/i, 'linear-gradient(135deg,#ffc17e,#fce3b9)', '🎃'],
+        [/family|celebration/i, 'linear-gradient(135deg,#f3b8d4,#fbe4ed)', '♥']
+      ];
+      const theme = themes.find(t => t[0].test(academyEventTitle(event))) ||
+        [null, 'linear-gradient(135deg,#9bd9cf,#e0f3ee)', '✦'];
+      image.style.setProperty('--event-gradient', theme[1]);
+      const symbol = document.createElement('span');
+      symbol.className = 'academy-event-symbol';
+      symbol.setAttribute('aria-hidden', 'true');
+      symbol.style.color = '#34434c';
+      symbol.textContent = theme[2];
+      image.appendChild(symbol);
 
       const dateBadge = document.createElement('span');
       dateBadge.className = 'academy-event-date-badge';
@@ -1778,6 +1792,13 @@
         description.className = 'academy-event-description';
         description.textContent = descriptionText;
         body.appendChild(description);
+      }
+
+      if (event.location) {
+        const location = document.createElement('p');
+        location.className = 'academy-event-location';
+        location.textContent = '📍 ' + event.location;
+        body.appendChild(location);
       }
 
       if (url) {
