@@ -1702,7 +1702,7 @@
     }
 
     function academyEventDescription(event) {
-      return String(event.description || '').trim();
+      return String(event.description || (/^Academy Chapel$/i.test(academyEventTitle(event)) ? 'Children gather for a weekly time of worship, Bible stories and prayer.' : '')).trim();
     }
 
     function academyFormatEventDate(event) {
@@ -1769,7 +1769,7 @@
 
       const dateBadge = document.createElement('span');
       dateBadge.className = 'academy-event-date-badge';
-      dateBadge.textContent = academyFormatEventDate(event);
+      dateBadge.textContent = (/^Academy Chapel$/i.test(academyEventTitle(event)) ? 'Next: ' : '') + academyFormatEventDate(event);
       image.appendChild(dateBadge);
 
       const body = document.createElement('div');
@@ -1832,6 +1832,7 @@
         }
 
         const now = Date.now();
+        const seenRecurring = new Set();
         const events = academyGetEvents(payload)
           .filter(event => {
             const rawStart = academyEventStart(event);
@@ -1846,6 +1847,12 @@
             if (Number.isNaN(aTime)) return 1;
             if (Number.isNaN(bTime)) return -1;
             return aTime - bTime;
+          })
+          .filter(event => {
+            if (!/^Academy Chapel$/i.test(academyEventTitle(event))) return true;
+            if (seenRecurring.has('chapel')) return false;
+            seenRecurring.add('chapel');
+            return true;
           })
           .slice(0, ACADEMY_MAX_EVENTS);
 
