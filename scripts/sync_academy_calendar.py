@@ -50,9 +50,9 @@ for event in recurring_ical_events.of(calendar).between(today, today + timedelta
     label = s.strftime("%a, %b %d").replace(" 0", " ")
     if all_day and (e.date() - s.date()).days > 1:
         label += " – " + (e - timedelta(days=1)).strftime("%b %d").replace(" 0", " ")
-    description = html.unescape(re.sub(r"<[^>]*>", "", re.sub(r"(?i)<br\\s*/?>|</p>", "\\n", str(event.get("DESCRIPTION", ""))))).strip()
+    description = html.unescape(re.sub(r"<[^>]*>", "", re.sub(r"(?i)<br\s*/?>|</p>", "\n", str(event.get("DESCRIPTION", ""))))).strip()
     # Fail closed for links, contact details, meeting credentials or sensitive topics.
-    if re.search(r"(?i)https?://|www\\.|@|\\b(?:zoom|passcode|password|meeting id|student name|medical|billing|interview|confidential|private|phone number)\\b|\\b\\d{3}[-. ]?\\d{3}[-. ]?\\d{4}\\b", description):
+    if re.search(r"(?i)https?://|www\.|@|\b(?:zoom|passcode|password|meeting id|student name|medical|billing|interview|confidential|private|phone number)\b|\b\d{3}[-. ]?\d{3}[-. ]?\d{4}\b", description):
         description = ""
     location_raw = str(event.get("LOCATION", "")).strip().casefold()
     location = "The Academy at VUMC" if location_raw == "vumc" or location_raw.startswith("versailles united methodist church") else ""
