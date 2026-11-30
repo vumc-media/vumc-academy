@@ -1,0 +1,180 @@
+{
+  "ok": true,
+  "events": [
+    {
+      "title": "Academy Chapel",
+      "startISO": "2026-12-03T00:00:00-05:00",
+      "endISO": "2026-12-04T00:00:00-05:00",
+      "dateShort": "Thu, Dec 3",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2026-12-10T00:00:00-05:00",
+      "endISO": "2026-12-11T00:00:00-05:00",
+      "dateShort": "Thu, Dec 10",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2026-12-17T00:00:00-05:00",
+      "endISO": "2026-12-18T00:00:00-05:00",
+      "dateShort": "Thu, Dec 17",
+      "time": ""
+    },
+    {
+      "title": "Academy Closed",
+      "startISO": "2026-12-23T00:00:00-05:00",
+      "endISO": "2027-01-02T00:00:00-05:00",
+      "dateShort": "Wed, Dec 23 \u2013 Jan 1",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-01-07T00:00:00-05:00",
+      "endISO": "2027-01-08T00:00:00-05:00",
+      "dateShort": "Thu, Jan 7",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-01-14T00:00:00-05:00",
+      "endISO": "2027-01-15T00:00:00-05:00",
+      "dateShort": "Thu, Jan 14",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-01-21T00:00:00-05:00",
+      "endISO": "2027-01-22T00:00:00-05:00",
+      "dateShort": "Thu, Jan 21",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-01-28T00:00:00-05:00",
+      "endISO": "2027-01-29T00:00:00-05:00",
+      "dateShort": "Thu, Jan 28",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-02-04T00:00:00-05:00",
+      "endISO": "2027-02-05T00:00:00-05:00",
+      "dateShort": "Thu, Feb 4",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-02-11T00:00:00-05:00",
+      "endISO": "2027-02-12T00:00:00-05:00",
+      "dateShort": "Thu, Feb 11",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-02-18T00:00:00-05:00",
+      "endISO": "2027-02-19T00:00:00-05:00",
+      "dateShort": "Thu, Feb 18",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-02-25T00:00:00-05:00",
+      "endISO": "2027-02-26T00:00:00-05:00",
+      "dateShort": "Thu, Feb 25",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-03-04T00:00:00-05:00",
+      "endISO": "2027-03-05T00:00:00-05:00",
+      "dateShort": "Thu, Mar 4",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-03-11T00:00:00-05:00",
+      "endISO": "2027-03-12T00:00:00-05:00",
+      "dateShort": "Thu, Mar 11",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-03-18T00:00:00-04:00",
+      "endISO": "2027-03-19T00:00:00-04:00",
+      "dateShort": "Thu, Mar 18",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-03-25T00:00:00-04:00",
+      "endISO": "2027-03-26T00:00:00-04:00",
+      "dateShort": "Thu, Mar 25",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-04-01T00:00:00-04:00",
+      "endISO": "2027-04-02T00:00:00-04:00",
+      "dateShort": "Thu, Apr 1",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-04-08T00:00:00-04:00",
+      "endISO": "2027-04-09T00:00:00-04:00",
+      "dateShort": "Thu, Apr 8",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-04-15T00:00:00-04:00",
+      "endISO": "2027-04-16T00:00:00-04:00",
+      "dateShort": "Thu, Apr 15",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-04-22T00:00:00-04:00",
+      "endISO": "2027-04-23T00:00:00-04:00",
+      "dateShort": "Thu, Apr 22",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-04-29T00:00:00-04:00",
+      "endISO": "2027-04-30T00:00:00-04:00",
+      "dateShort": "Thu, Apr 29",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-05-06T00:00:00-04:00",
+      "endISO": "2027-05-07T00:00:00-04:00",
+      "dateShort": "Thu, May 6",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-05-13T00:00:00-04:00",
+      "endISO": "2027-05-14T00:00:00-04:00",
+      "dateShort": "Thu, May 13",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-05-20T00:00:00-04:00",
+      "endISO": "2027-05-21T00:00:00-04:00",
+      "dateShort": "Thu, May 20",
+      "time": ""
+    },
+    {
+      "title": "Academy Chapel",
+      "startISO": "2027-05-27T00:00:00-04:00",
+      "endISO": "2027-05-28T00:00:00-04:00",
+      "dateShort": "Thu, May 27",
+      "time": ""
+    }
+  ]
+}
