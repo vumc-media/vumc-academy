@@ -1684,7 +1684,9 @@
     }
 
     function academyEventTitle(event) {
-      return event.title || event.name || event.eventName || event.summary || 'Academy Event';
+      const title = event.title || event.name || event.eventName || event.summary || 'Academy Event';
+      if (/^Academy Closed$/i.test(title) && /christmas|holiday break/i.test(event.description || '') && /-12-/.test(academyEventStart(event))) return 'Academy Closed – Christmas Break';
+      return title;
     }
 
     function academyEventStart(event) {
@@ -1702,6 +1704,7 @@
     }
 
     function academyEventDescription(event) {
+      if (/^Academy Closed – Christmas Break$/i.test(academyEventTitle(event)) && /^holiday break closure\.?$/i.test(String(event.description || '').trim())) return 'The Academy will be closed for Christmas break.';
       return String(event.description || (/^Academy Chapel$/i.test(academyEventTitle(event)) ? 'Children gather for a weekly time of worship, Bible stories and prayer.' : '')).trim();
     }
 
