@@ -216,6 +216,15 @@
       "endISO": "2027-05-28T00:00:00-04:00",
       "dateShort": "Thu, May 27",
       "time": ""
+    },
+    {
+      "description": "",
+      "location": "The Academy at VUMC",
+      "title": "Academy Chapel",
+      "startISO": "2027-06-03T00:00:00-04:00",
+      "endISO": "2027-06-04T00:00:00-04:00",
+      "dateShort": "Thu, Jun 3",
+      "time": ""
     }
   ]
 }
