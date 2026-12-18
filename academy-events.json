@@ -2,15 +2,6 @@
   "ok": true,
   "events": [
     {
-      "description": "",
-      "location": "The Academy at VUMC",
-      "title": "Academy Chapel",
-      "startISO": "2026-12-17T00:00:00-05:00",
-      "endISO": "2026-12-18T00:00:00-05:00",
-      "dateShort": "Thu, Dec 17",
-      "time": ""
-    },
-    {
       "description": "Christmas Break",
       "location": "",
       "title": "Academy Closed",
